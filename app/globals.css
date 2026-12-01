@@ -97,5 +97,29 @@ footer strong { margin-left: 12px; }
 .memory-status { position:absolute;z-index:3;top:24px;left:28px;right:28px;display:flex;justify-content:space-between;align-items:center;font:800 9px/1 var(--font-geist-mono);letter-spacing:.14em;color:#b7bbc4; }
 .memory-status strong { color:var(--memory-accent);font-size:14px; }
 .memory-shell .results-card > p, .memory-shell .results-card small { color:var(--memory-accent); }
+.quickfire-shell { --quickfire-accent: #ffca6a; }
+.quickfire-shell .game-brand strong, .quickfire-shell .eyebrow span, .quickfire-shell .phase-card p { color: var(--quickfire-accent); }
+.quickfire-shell .game-info h1 em { -webkit-text-stroke-color: var(--quickfire-accent); }
+.quickfire-shell .primary-button, .quickfire-button { background: var(--quickfire-accent); }
+.quickfire-board { cursor: default; }
+.quickfire-preview { width:116px;height:116px;border:1px solid rgba(255,202,106,.42);display:grid;place-items:center;position:relative;transform:rotate(-5deg);box-shadow:0 0 55px rgba(255,202,106,.1); }
+.quickfire-preview b { font-family:Georgia,serif;font-size:86px;line-height:1;transform:skew(-8deg);text-shadow:8px 8px 0 rgba(255,202,106,.18); }
+.quickfire-preview i { position:absolute;width:14px;height:14px;border-radius:50%;background:var(--quickfire-accent);right:-7px;top:-7px;box-shadow:0 0 18px var(--quickfire-accent); }
+.trivia-panel { position:absolute;z-index:2;inset:0;padding:34px 44px 28px;display:flex;flex-direction:column; }
+.trivia-head { display:flex;justify-content:space-between;align-items:center;font:800 9px/1 var(--font-geist-mono);letter-spacing:.14em;color:#b7bbc4; }
+.trivia-head strong { font-size:20px;color:var(--quickfire-accent);letter-spacing:0; }
+.trivia-head strong.danger { color:#ff746d; }
+.trivia-panel h2 { max-width:720px;margin:34px 0 28px;font-size:clamp(28px,3.2vw,46px);line-height:1.08;letter-spacing:-.055em; }
+.answer-grid { display:grid;grid-template-columns:1fr 1fr;gap:10px; }
+.answer-button { min-height:78px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.025);color:#f1f0ea;padding:12px 16px;display:flex;align-items:center;gap:14px;text-align:left;font-size:15px;font-weight:800;cursor:pointer;transition:.12s ease; }
+.answer-button span { flex:0 0 32px;width:32px;height:32px;border:1px solid rgba(255,202,106,.42);display:grid;place-items:center;font:800 10px/1 var(--font-geist-mono);color:var(--quickfire-accent); }
+.answer-button:not(:disabled):hover { border-color:var(--quickfire-accent);background:rgba(255,202,106,.08);transform:translateY(-2px); }
+.answer-button.correct { border-color:#48cf83;background:rgba(72,207,131,.16); }
+.answer-button.correct span { border-color:#48cf83;color:#48cf83; }
+.answer-button.wrong { border-color:#ff746d;background:rgba(255,116,109,.16); }
+.answer-button.wrong span { border-color:#ff746d;color:#ff746d; }
+.question-progress { height:3px;margin-top:auto;background:rgba(255,255,255,.08); }
+.question-progress i { display:block;height:100%;background:var(--quickfire-accent);transition:width 1s linear; }
+.quickfire-shell .results-card > p, .quickfire-shell .results-card small { color:var(--quickfire-accent); }
 @media(max-width:900px){.game-shell{padding:0 20px}.game-layout{height:auto;min-height:calc(100vh - 86px);grid-template-columns:1fr;gap:20px;padding:30px 0}.game-info{height:auto}.game-info h1{font-size:52px}.game-info>p:not(.eyebrow){margin-bottom:24px}.game-stats{display:grid;grid-template-columns:repeat(3,1fr);margin:24px 0}.game-stats div{height:54px;padding:0 12px}.arena-board{height:50vh;min-height:380px}.primary-button{height:56px}.game-topbar{grid-template-columns:1fr auto}.game-brand{display:none}}
-@media(max-width:520px){.back-link{font-size:8px}.live-pill{font-size:8px}.game-layout{min-height:calc(100vh - 86px)}.arena-board{min-height:430px}.game-info h1{font-size:46px}.results-card h2{font-size:58px}.coming-shell h1{font-size:64px}}
+@media(max-width:520px){.back-link{font-size:8px}.live-pill{font-size:8px}.game-layout{min-height:calc(100vh - 86px)}.arena-board{min-height:430px}.game-info h1{font-size:46px}.results-card h2{font-size:58px}.coming-shell h1{font-size:64px}.trivia-panel{padding:24px 20px 20px}.trivia-panel h2{margin:24px 0 20px;font-size:28px}.answer-grid{grid-template-columns:1fr}.answer-button{min-height:64px;padding:9px 12px;font-size:13px}}

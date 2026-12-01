@@ -3,7 +3,7 @@ import Link from "next/link";
 const games = [
   { number: "01", title: "Reflex Rush", detail: "Reaction / Speed", href: "/games/reflex-rush", tone: "cyan", live: true },
   { number: "02", title: "Memory Grid", detail: "Pattern / Recall", href: "/games/memory-grid", tone: "violet", live: true },
-  { number: "03", title: "Quickfire", detail: "Trivia / Knowledge", href: "/games/quickfire", tone: "amber", live: false },
+  { number: "03", title: "Quickfire", detail: "Original Arena Trivia", href: "/games/quickfire", tone: "amber", live: true },
 ];
 
 export default function Home() {
